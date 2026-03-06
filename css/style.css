@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  background-color: #0b3c5d;
+  font-family: "Montserrat", sans-serif;
+}
+/*Centralizar o site*/
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+header {
+  background-color: #188fa7;
+  color: #f5f5f5;
+  text-align: center;
+  padding: 5px;
+  margin-top: 10px;
+  border-radius: 15px;
+}
+
+header img {
+  max-width: 75px;
+}
+
+.conteudo-header {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+/*Permite alinhamento de caixas(divs)*/
+.conteudo {
+  display: flex;
+  height: 100vh;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 8%;
+  background-color: #96c9dc;
+  padding: 30px 10px;
+  margin-top: 20px;
+}
+
+nav img {
+  max-width: 50px;
+  transition: transform 0.3s ease;
+}
+
+nav img:hover {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.icons {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.logout {
+  margin-top: auto;
+}
+
+main {
+  margin-left: 10px;
+  margin-top: 20px;
+  width: 90%;
+  color: #000;
+  display: flex;
+}
+
+footer {
+  font-weight: 500;
+  margin-top: 5px;
+  background-color: #188fa7;
+  color: #f5f5f5;
+  text-align: center;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: #f5f5f5;
+  padding: 25px 30px;
+  width: 80%;
+}
+section img {
+  margin-top: 10px;
+  max-width: 70%;
+  border-radius: 20px;
+  box-shadow: 0 0 5px 0.5px;
+}
+
+aside {
+ text-align: center;
+  margin-left: 5px;
+  background-color: #f5f5f5;
+  padding: 5px;
+  width: 20%;
+}
+
+aside .links{
+ width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+aside .link{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #96c9dc;
+  padding: 5px;
+  border-radius: 12px;
+}
+
+aside .links img {
+  max-width: 30px;
+}
+
+aside .link:hover{
+  background-color: #188fa7;
+}
+
+nav,
+main,
+section,
+aside {
+  border-radius: 30px;
+}
